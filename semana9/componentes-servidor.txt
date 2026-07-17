@@ -1,0 +1,14 @@
+Sistema operativo:
+Es el software principal que administra y coordina todo el hardware físico de la máquina y sus recursos (como memoria RAM y procesador). Actúa como la plataforma base indispensable sobre la cual se ejecutan todos los programas y entornos de ejecución del servidor.
+
+Node.js:
+Es un entorno de ejecución que permite procesar código de JavaScript directamente en el servidor, fuera del navegador web tradicional. Proporciona las herramientas necesarias para que el sistema operativo pueda interpretar, procesar y ejecutar lógica de backend eficientemente.
+
+Aplicación server.js:
+Es el archivo con el código de nuestra aplicación backend que define las reglas del negocio, el comportamiento del servidor y las rutas disponibles. Se encarga de recibir las peticiones de los usuarios, procesar la información y retornar las respuestas correspondientes.
+
+Puerto:
+Es una interfaz lógica o "puerta de entrada" específica en la dirección del servidor que canaliza el tráfico de red de un servicio concreto. Permite que múltiples aplicaciones web coexistan en la misma máquina sin que sus comunicaciones se mezclen o interfieran entre sí.
+
+Logs:
+Son archivos de registro cronológico en texto plano donde el servidor documenta todos los eventos importantes, accesos de usuarios y errores. Funcionan como una bitácora de actividad clave para realizar auditorías de seguridad y facilitar el diagnóstico rápido de fallas en el sistema.

@@ -1,0 +1,7 @@
+La estabilidad y seguridad de un servidor que aloja plataformas comunitarias son fundamentales para garantizar la continuidad 
+del servicio y proteger la integridad de quienes participan en él. Un servidor inestable, que sufra caídas constantes,
+interrumpe procesos colectivos importantes, desgasta la confianza de los usuarios y puede provocar la pérdida de datos o 
+propuestas valiosas de la comunidad. Por otro lado, la falta de seguridad expone la infraestructura a ataques maliciosos, 
+inyecciones de código o accesos no autorizados que comprometen la privacidad de la información y la autenticidad de los debates.
+Mantener el sistema robusto, monitorizado y seguro asegura que la plataforma cumpla su propósito de ser un espacio confiable,
+democrático y accesible para la colaboración activa de todos sus miembros.
